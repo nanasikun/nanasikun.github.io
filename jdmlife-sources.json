@@ -1,0 +1,136 @@
+{
+  "sources": [
+    {
+      "name": "ベストカーWeb",
+      "url": "https://bestcarweb.jp/feed",
+      "allowNoPhoto": false,
+      "keyword": null
+    },
+    {
+      "name": "Motor-Fan",
+      "url": "https://motor-fan.jp/feed",
+      "allowNoPhoto": false,
+      "keyword": null
+    },
+    {
+      "name": "clicccar",
+      "url": "https://clicccar.com/feed/",
+      "allowNoPhoto": false,
+      "keyword": null
+    },
+    {
+      "name": "Lexus",
+      "url": "https://lexusenthusiast.com/feed/",
+      "allowNoPhoto": false,
+      "keyword": null
+    },
+    {
+      "name": "Acura",
+      "url": "https://acuraconnected.com/feed/",
+      "allowNoPhoto": false,
+      "keyword": null
+    },
+    {
+      "name": "Infiniti",
+      "url": "https://thenewswheel.com/?s=Infiniti&feed=rss2",
+      "allowNoPhoto": false,
+      "keyword": "Infiniti"
+    },
+    {
+      "name": "シーエルリンク",
+      "url": "https://www.cl-link.com/feed/",
+      "allowNoPhoto": false,
+      "keyword": null
+    },
+    {
+      "name": "OVER-TECH",
+      "url": "https://rssblog.ameba.jp/overtech/rss20.xml",
+      "allowNoPhoto": false,
+      "keyword": null
+    },
+    {
+      "name": "GARVY+",
+      "url": "https://www.garvyplus.jp/feed/",
+      "allowNoPhoto": false,
+      "keyword": null
+    },
+    {
+      "name": "もりりんパパ",
+      "url": "https://syatyuhaku-moririnpapa.com/feed/",
+      "allowNoPhoto": false,
+      "keyword": null
+    },
+    {
+      "name": "Kamikaze",
+      "url": "https://rssblog.ameba.jp/sukezane-ikeda/rss20.xml",
+      "allowNoPhoto": false,
+      "keyword": null
+    },
+    {
+      "name": "ぱんだガレージ",
+      "url": "https://www.pda-garage.net/index.rdf",
+      "allowNoPhoto": false,
+      "keyword": null
+    },
+    {
+      "name": "86オーナー'S日記",
+      "url": "https://tomonao201505.seesaa.net/index.rdf",
+      "allowNoPhoto": false,
+      "keyword": null
+    },
+    {
+      "name": "どっかんターボ",
+      "url": "https://dokkan-turbo.com/feed/",
+      "allowNoPhoto": true,
+      "keyword": null
+    },
+    {
+      "name": "L880コペンどうよ",
+      "url": "https://rssblog.ameba.jp/copen-kurazame/rss20.xml",
+      "allowNoPhoto": false,
+      "keyword": null
+    },
+    {
+      "name": "NBロードスター",
+      "url": "https://mx-5nb.com/feed/",
+      "allowNoPhoto": true,
+      "keyword": null
+    },
+    {
+      "name": "Weekend Garage",
+      "url": "https://note.com/tnli/rss",
+      "allowNoPhoto": true,
+      "keyword": null
+    },
+    {
+      "name": "LOGUE OUT",
+      "url": "https://lessismore-blog.com/feed/",
+      "allowNoPhoto": false,
+      "keyword": null
+    },
+    {
+      "name": "TRANS CAR",
+      "url": "https://transcarweb.com/feed",
+      "allowNoPhoto": false,
+      "keyword": null
+    },
+    {
+      "name": "MotoMegane CARS",
+      "url": "https://www.motomegane.com/category/car_news/feed",
+      "allowNoPhoto": false,
+      "keyword": null
+    },
+    {
+      "name": "AUTO CAMPER",
+      "url": "https://www.autocamper.jp/feed/",
+      "allowNoPhoto": false,
+      "keyword": null
+    },
+    {
+      "name": "DAMD公式",
+      "url": "https://www.damd.co.jp/feed",
+      "allowNoPhoto": false,
+      "keyword": null
+    }
+  ]
+}
